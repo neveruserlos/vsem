@@ -1,0 +1,7 @@
+D:\git neveruser\nelev\nelev\bin\Debug\nelev.exe.config
+D:\git neveruser\nelev\nelev\bin\Debug\nelev.exe
+D:\git neveruser\nelev\nelev\bin\Debug\nelev.pdb
+D:\git neveruser\nelev\nelev\obj\Debug\nelev.csprojAssemblyReference.cache
+D:\git neveruser\nelev\nelev\obj\Debug\nelev.csproj.CoreCompileInputs.cache
+D:\git neveruser\nelev\nelev\obj\Debug\nelev.exe
+D:\git neveruser\nelev\nelev\obj\Debug\nelev.pdb
